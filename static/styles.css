@@ -1,0 +1,115 @@
+/* Configuración general */
+body {
+    font-family: 'Verdana', sans-serif;
+    background-color: #e8f5e9; /* Verde claro */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor principal */
+.chat-container {
+    width: 420px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #4caf50; /* Verde oscuro */
+}
+
+/* Título del chatbot */
+.chat-title {
+    background-color: #388e3c; /* Verde más oscuro */
+    color: #ffffff;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 1.6em;
+    font-weight: bold;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Caja de chat */
+.chat-box {
+    flex-grow: 1;
+    padding: 12px;
+    overflow-y: auto;
+    background-color: #f1f8e9; /* Verde muy claro */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Mensajes del chatbot */
+.chat-message {
+    padding: 10px 15px;
+    margin: 6px 0;
+    border-radius: 10px;
+    max-width: 80%;
+    font-size: 1em;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+/* Mensajes del usuario */
+.user-message {
+    background-color: #81c784; /* Verde intermedio */
+    color: #ffffff;
+    align-self: flex-end;
+    font-weight: bold;
+}
+
+/* Mensajes del bot */
+.bot-message {
+    background-color: #66bb6a; /* Verde más intenso */
+    color: #ffffff;
+    align-self: flex-start;
+}
+
+/* Contenedor de entrada */
+.chat-input-container {
+    display: flex;
+    border-top: 2px solid #4caf50; /* Verde oscuro */
+}
+
+/* Entrada de texto */
+.chat-input {
+    flex-grow: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    background-color: #e8f5e9; /* Fondo verde claro */
+    color: #2e7d32; /* Verde texto */
+    font-weight: bold;
+}
+
+/* Botón de enviar */
+.send-button {
+    background-color: #4caf50; /* Verde oscuro */
+    color: #ffffff;
+    border: none;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.send-button:hover {
+    background-color: #388e3c; /* Verde más oscuro */
+}
+
+/* Estilo personalizado para los títulos del chatbot */
+.chat-title::after {
+    content: " - UAM Chatbot de Reciclaje";
+    font-size: 0.8em;
+    display: block;
+    font-weight: normal;
+    margin-top: 4px;
+}
